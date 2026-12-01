@@ -1,0 +1,130 @@
+
+> landtrust@1.0.0 dev
+> vite --host 127.0.0.1
+
+
+  VITE v8.4.0  ready in 936 ms
+
+  ➜  Local:   http://127.0.0.1:5173/
+  ➜  press h + enter to show help
+2:09:10 am [vite] (client) hmr update /src/styles/index.css
+2:10:15 am [vite] (client) hmr update /src/styles/index.css, /src/pages/SearchResultsPage.jsx, /src/pages/HomePage.jsx, /src/pages/PropertyDetailPage.jsx
+2:10:45 am [vite] (client) hmr update /src/styles/index.css, /src/pages/SearchResultsPage.jsx, /src/pages/HomePage.jsx, /src/pages/PropertyDetailPage.jsx
+2:11:29 am [vite] (client) page reload index.html
+2:11:31 am [vite] (client) page reload index.html
+2:11:38 am [vite] (client) hmr update /src/styles/index.css
+2:11:40 am [vite] (client) hmr update /src/styles/index.css
+2:11:56 am [vite] (client) hmr update /src/styles/index.css
+2:11:57 am [vite] (client) hmr update /src/styles/index.css
+2:12:18 am [vite] (client) hmr update /src/layouts/AppLayout.jsx, /src/styles/index.css
+2:12:20 am [vite] (client) hmr update /src/layouts/AppLayout.jsx, /src/styles/index.css
+2:12:27 am [vite] (client) hmr update /src/pages/HomePage.jsx, /src/styles/index.css
+2:14:08 am [vite] (client) hmr update /src/pages/HomePage.jsx, /src/styles/index.css
+2:14:09 am [vite] (client) hmr update /src/pages/HomePage.jsx, /src/styles/index.css
+2:14:12 am [vite] (client) hmr update /src/pages/SearchResultsPage.jsx, /src/styles/index.css
+2:14:35 am [vite] (client) hmr update /src/pages/SearchResultsPage.jsx, /src/styles/index.css
+2:14:36 am [vite] (client) hmr update /src/pages/SearchResultsPage.jsx, /src/styles/index.css
+2:14:38 am [vite] (client) hmr update /src/pages/PropertyDetailPage.jsx, /src/styles/index.css
+2:14:59 am [vite] (client) hmr update /src/pages/PropertyDetailPage.jsx, /src/styles/index.css
+2:15:00 am [vite] (client) hmr update /src/pages/PropertyDetailPage.jsx, /src/styles/index.css
+2:15:12 am [vite] (client) dependency optimized: react-leaflet
+2:15:12 am [vite] (client) optimized dependencies changed. reloading
+2:16:08 am [vite] (client) hmr update /src/components/ThemeToggle.jsx, /src/styles/index.css
+2:16:09 am [vite] (client) hmr update /src/layouts/AppLayout.jsx, /src/styles/index.css
+2:53:06 am [vite] (client) [console.warn] No routes matched location "/buyer" 
+2:53:06 am [vite] (client) [console.warn] No routes matched location "/buyer" 
+2:53:07 am [vite] (client) [console.warn] No routes matched location "/buyer/dashboard" 
+2:53:07 am [vite] (client) [console.warn] No routes matched location "/buyer/dashboard" 
+2:53:08 am [vite] (client) [console.warn] No routes matched location "/seller" 
+2:53:08 am [vite] (client) [console.warn] No routes matched location "/seller" 
+2:53:08 am [vite] (client) [console.warn] No routes matched location "/seller/dashboard" 
+2:53:08 am [vite] (client) [console.warn] No routes matched location "/seller/dashboard" 
+2:53:09 am [vite] (client) [console.warn] No routes matched location "/admin" 
+2:53:09 am [vite] (client) [console.warn] No routes matched location "/admin" 
+2:53:10 am [vite] (client) [console.warn] No routes matched location "/admin/dashboard" 
+2:53:10 am [vite] (client) [console.warn] No routes matched location "/admin/dashboard" 
+3:07:56 am [vite] (client) [console.warn] No routes matched location "/admin/dashboard" 
+3:07:56 am [vite] (client) [console.warn] No routes matched location "/admin/dashboard" 
+3:07:58 am [vite] (client) [console.warn] No routes matched location "/admin/dashboard" 
+3:07:58 am [vite] (client) [console.warn] No routes matched location "/admin/dashboard" 
+3:08:06 am [vite] (client) hmr update /src/App.jsx, /src/styles/index.css
+3:13:04 am [vite] (client) hmr update /src/styles/index.css, /src/pages/PropertyDetailPage.jsx, /src/pages/HomePage.jsx, /src/pages/SearchResultsPage.jsx, /src/components/PropertyMap.jsx
+3:13:06 am [vite] (client) hmr update /src/App.jsx, /src/styles/index.css
+3:16:23 am [vite] (client) hmr update /src/styles/index.css, /src/pages/BuyerDashboardPage.jsx
+3:23:22 am [vite] (client) hmr update /src/App.jsx, /src/styles/index.css
+3:32:10 am [vite] (client) hmr update /src/pages/SellerDashboardPage.jsx, /src/styles/index.css
+3:34:29 am [vite] (client) hmr update /src/App.jsx, /src/styles/index.css
+3:46:45 am [vite] (client) hmr update /src/styles/index.css, /src/pages/SellerDashboardPage.jsx, /src/pages/AdminDashboardPage.jsx
+3:46:45 am [vite] (client) Pre-transform error: Failed to load url /src/data/demoStore.js (resolved id: C:/Users/unnat/OneDrive/Desktop/workspace/landtrust/src/data/demoStore.js) in C:/Users/unnat/OneDrive/Desktop/workspace/landtrust/src/pages/SellerDashboardPage.jsx. Does the file exist?
+3:46:45 am [vite] (client) Pre-transform error: Failed to load url /src/data/demoStore.js (resolved id: C:/Users/unnat/OneDrive/Desktop/workspace/landtrust/src/data/demoStore.js) in C:/Users/unnat/OneDrive/Desktop/workspace/landtrust/src/pages/SellerDashboardPage.jsx. Does the file exist?
+3:46:45 am [vite] (client) [console.error] [vite] Failed to reload /src/pages/AdminDashboardPage.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+3:46:45 am [vite] (client) [console.error] [vite] Failed to reload /src/pages/SellerDashboardPage.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+3:47:11 am [vite] (client) page reload src/data/demoStore.js
+3:47:42 am [vite] (client) hmr update /src/pages/SellerDashboardPage.jsx, /src/styles/index.css
+3:47:54 am [vite] (client) hmr update /src/styles/index.css, /src/pages/AdminDashboardPage.jsx
+3:48:21 am [vite] (client) hmr update /src/pages/HomePage.jsx, /src/styles/index.css
+3:48:21 am [vite] (client) hmr update /src/pages/SearchResultsPage.jsx, /src/styles/index.css
+3:48:22 am [vite] (client) hmr update /src/styles/index.css, /src/pages/BuyerDashboardPage.jsx
+3:48:23 am [vite] (client) hmr update /src/components/PropertyMap.jsx, /src/styles/index.css
+3:48:31 am [vite] (client) hmr update /src/pages/PropertyDetailPage.jsx, /src/styles/index.css
+3:48:46 am [vite] (client) hmr update /src/styles/index.css, /src/pages/SellerDashboardPage.jsx, /src/pages/AdminDashboardPage.jsx, /src/pages/HomePage.jsx, /src/pages/SearchResultsPage.jsx, /src/pages/BuyerDashboardPage.jsx, /src/components/PropertyMap.jsx, /src/pages/PropertyDetailPage.jsx
+3:48:46 am [vite] (client) hmr update /src/pages/PropertyDetailPage.jsx, /src/styles/index.css
+3:49:07 am [vite] (client) hmr update /src/styles/index.css, /src/pages/SellerDashboardPage.jsx, /src/pages/AdminDashboardPage.jsx, /src/pages/HomePage.jsx, /src/pages/SearchResultsPage.jsx, /src/pages/BuyerDashboardPage.jsx, /src/components/PropertyMap.jsx, /src/pages/PropertyDetailPage.jsx
+3:49:35 am [vite] (client) [Unhandled error] ReferenceError: properties is not defined
+ > LocationTile src/pages/HomePage.jsx:40:84
+    38 |  function Field({ label, value, onChange, options }) { return <label className="relative bg-ivory px-5 py-4"><span cla...
+    39 |  function RoleCard({ role, icon, title, items, to, action }) { return <article className="group border border-forest/1...
+    40 |  ...name }) { const location = getLocation(name); const count = properties.filter((property) => property.district === ...
+       |                                                                 ^
+    41 |  function PropertyCard({ property }) { const dimensions = property.frontage && property.depth ? `${property.frontage} ...
+    42 |  function ReportPreview({ property }) { return <div className="relative border border-forest/20 bg-cream p-4 sm:p-7"><...
+ > Object.react_stack_bottom_frame node_modules/react-dom/cjs/react-dom-client.development.js:28571:19
+ > renderWithHooks node_modules/react-dom/cjs/react-dom-client.development.js:8030:21
+ > updateFunctionComponent node_modules/react-dom/cjs/react-dom-client.development.js:10569:18
+ > beginWork node_modules/react-dom/cjs/react-dom-client.development.js:12205:17
+ > runWithFiberInDEV node_modules/react-dom/cjs/react-dom-client.development.js:1045:29
+ > performUnitOfWork node_modules/react-dom/cjs/react-dom-client.development.js:19176:21
+ > workLoopSync node_modules/react-dom/cjs/react-dom-client.development.js:19004:40
+ > renderRootSync node_modules/react-dom/cjs/react-dom-client.development.js:18985:10
+ > performWorkOnRoot node_modules/react-dom/cjs/react-dom-client.development.js:18094:34
+
+3:49:35 am [vite] (client) [console.warn] An error occurred in the <LocationTile> component.
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries.
+
+3:49:47 am [vite] (client) hmr update /src/pages/HomePage.jsx, /src/styles/index.css
+4:16:16 am [vite] (client) hmr update /src/styles/index.css
+4:16:53 am [vite] (client) page reload src/main.jsx
+4:16:54 am [vite] (client) dependency optimized: @supabase/supabase-js
+4:16:54 am [vite] (client) optimized dependencies changed. reloading
+4:16:55 am [vite] (client) [console.warn] [LANDTRUST] Supabase is not configured. Add VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY to a local .env file before using Supabase features.
+4:17:04 am [vite] (client) [console.warn] [LANDTRUST] Supabase is not configured. Add VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY to a local .env file before using Supabase features.
+4:23:20 am [vite] .env changed, restarting server...
+4:23:20 am [vite] server restarted.
+4:23:21 am [vite] (client) [console.warn] [LANDTRUST] Supabase is not configured. Add VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY to a local .env file before using Supabase features.
+4:23:26 am [vite] .env changed, restarting server...
+4:23:26 am [vite] server restarted.
+4:23:28 am [vite] (client) [console.warn] [LANDTRUST] Supabase is not configured. Add VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY to a local .env file before using Supabase features.
+4:25:23 am [vite] .env changed, restarting server...
+4:25:23 am [vite] server restarted.
+4:25:27 am [vite] .env changed, restarting server...
+4:25:27 am [vite] server restarted.
+4:30:19 am [vite] .env changed, restarting server...
+4:30:19 am [vite] server restarted.
+4:30:19 am [vite] (client) [console.warn] [LANDTRUST] Supabase is not configured. Add VITE_SUPABASE_URL and VITE_SUPABASE_ANON_KEY to a local .env file before using Supabase features.
+4:34:10 am [vite] .env changed, restarting server...
+4:34:10 am [vite] server restarted.
+10:55:13 am [vite] .env.development.local changed, restarting server...
+10:55:13 am [vite] server restarted.
+10:57:29 am [vite] .env.development.local changed, restarting server...
+10:57:29 am [vite] server restarted.
+11:02:35 am [vite] (client) hmr update /src/App.jsx, /src/styles/index.css
+11:02:52 am [vite] (client) hmr update /src/App.jsx, /src/styles/index.css
+11:03:19 am [vite] (client) hmr update /src/pages/DevSupabaseConnectivityPage.jsx, /src/styles/index.css
+11:03:19 am [vite] (client) [console.error] [vite] Failed to reload /src/pages/DevSupabaseConnectivityPage.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+11:03:19 am [vite] (client) [console.error] [vite] Failed to reload /src/pages/DevSupabaseConnectivityPage.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+11:03:19 am [vite] (client) [console.error] [vite] Failed to reload /src/pages/DevSupabaseConnectivityPage.jsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+11:03:20 am [vite] (client) hmr update /src/App.jsx, /src/styles/index.css
+3:57:17 pm [vite] .env.development.local changed, restarting server...
+3:57:17 pm [vite] server restarted.
